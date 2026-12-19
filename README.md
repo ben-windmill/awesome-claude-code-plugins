@@ -146,6 +146,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [founder-toolkit](https://github.com/mooster/founder-toolkit) - 4 skills for startup founders: investor update writer (YC/a16z format), pitch deck reviewer (10-dimension VC scoring), SaaS metrics dashboard with benchmarks, and outreach lead scorer (ICP-first, tested on 300+ companies). Built by Mu Chen, CEO of Canopy Cloud ($120B+ AUM).
 - [overloop-cli](./plugins/overloop-cli)
 - [signals-cli](./plugins/signals-cli)
+- [traxy](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine and remote MCP server (`https://api.traxy.ai/api/v1/mcp`) with 7 Claude Code skills for B2B lead discovery, buying-signal tracking, and LinkedIn/email outbound drafting.
 
 ### Code Quality Testing
 - [autoresearch](./plugins/autoresearch)
